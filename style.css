@@ -7,12 +7,14 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    height: 140px;
 
 }
 nav ul {
     list-style: none;
     display: flex;
     gap: 2rem;
+    font-size: large;
 }
 nav a {
     color: aliceblue;
@@ -22,7 +24,7 @@ nav a {
 }
 
 nav a:hover {
-    text-shadow: 0 0 2px #00f, 0 0 5px #00f, 0 0 10px #00f;
+    text-shadow: 0 0 2px rgb(80, 231, 105), 0 0 5px rgb(80, 231, 105), 0 0 10px rgb(80, 231, 105);
     color: #fff;
     
 
@@ -32,14 +34,130 @@ h1 {
     color: antiquewhite;
     font-family: 'Cinzel', sans-serif;
     padding-left: 0%;
+    
 }
 .logo {
-    height: 50px;
-    width: 50px;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-    max-width: none;
+    height: 10%;
+    width: 10%;
+    border-radius: 30%;
+    padding-right: 0%;
     
 }
 
+.Welcome {
+    background: #f5f5f5;
+    padding: 60px 10%;
+    padding-left: 20%;
+    color: #222;
+    font-family: 'poppins' , sans-serif;
+    line-height: 1.6;
+}
+
+section h2 {
+    font-family: 'cinzel', serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+footer {
+    background: linear-gradient(90deg, #121212, #2d2c2c);
+    text-align: center;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    font-size: 5rem;
+    margin-top: 10%;
+}
+footer a {
+    color: #c36464;
+    font-size: 15px;
+    transition: color 0.3s ease;
+    margin: auto;
+}
+
+footer a:hover {
+    color: #66ffa8;
+    text-shadow: 0 0 8px #00e66f;
+
+}
+.About{
+    margin-right: 60%;
+    margin-left: 50px;
+    margin-top: 20px;
+    background: #f5f5f5;
+    border-color: #573c24;
+    border-width: 0.4rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-style: solid;
+    
+}
+
+.About h2 {
+    font-size: 45px;
+    padding: 0%;
+
+}
+.About p {
+    font-size: 25px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    
+    
+}
+
+
+.president img {
+    position: absolute; 
+    top: 35rem;            
+    left: 50%;         
+    width: 200px;      
+    height: auto;   
+    border-style: solid;
+    border-color: #573c24;
+    border-width: 0.2rem;   
+
+    
+    
+}
+.info {
+    position: absolute; 
+    top: 50rem;            
+    left: 50%;         
+    width: 200px;      
+    height: auto; 
+    font-size: 20px;
+    margin-top: 6px;
+
+}
+.info h5 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.vice-president img {
+    position: absolute; 
+    top: 35rem;            
+    left: 70%;         
+    width: 200px;      
+    height: 240px; 
+    border-style: solid;
+    border-color: #573c24;
+    border-width: 0.2rem;
+
+}
+.info2 {
+    position: absolute; 
+    top: 50rem;            
+    left: 70%;         
+    width: 200px;      
+    height: auto; 
+    font-size: 20px;
+    margin-top: 6px;
+
+}
+.info2 h5 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
